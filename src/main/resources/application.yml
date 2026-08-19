@@ -1,0 +1,12 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/customerdb
+    username: root
+    password: admin
+
+  batch:
+    jdbc:
+      initialize-schema: always
+
+    job:
+      enabled: true
